@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://si8rwiwm7dj8"]
+
+[ext_resource type="Script" uid="uid://cx72ftfr0ho4l" path="res://Iroha.gd" id="1_3r1ko"]
+
+[node name="Node" type="Node" unique_id=1907212225]
+script = ExtResource("1_3r1ko")
